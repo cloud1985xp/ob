@@ -381,9 +381,9 @@
         "direction": "vertical",
         "x": 56,
         "y": 30,
-        "width": 932,
-        "height": 1050,
-        "maximize": true,
+        "width": 1864,
+        "height": 994,
+        "maximize": false,
         "zoom": 0
       }
     ]
