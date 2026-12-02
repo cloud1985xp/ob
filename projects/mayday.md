@@ -5,4 +5,7 @@
 - 用最新穩定版本的 phoenix + liveview + postgres
 - 前端用 esbuild + tailwindcss + daisyui 為基礎
 - 用 storybook 來做元件庫的定義預覽
+- 可用 phoenix 內建的 user 登入系統先建立用戶機制
+	- 但未來會裝自架的 OAuth 服務做 SSO (之後再討論&處理)
 
+目前只做專案的初始化，若有任何不確定的問題請與我討論
