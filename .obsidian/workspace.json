@@ -8,6 +8,20 @@
         "type": "tabs",
         "children": [
           {
+            "id": "d71dbd4384239cf3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/Idea.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Idea"
+            }
+          },
+          {
             "id": "035c9fd5bfbf6395",
             "type": "leaf",
             "state": {
@@ -19,6 +33,20 @@
               },
               "icon": "lucide-file",
               "title": "NK 202610"
+            }
+          },
+          {
+            "id": "895abb057c433626",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/NK_202611.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NK_202611"
             }
           },
           {
@@ -35,7 +63,8 @@
               "title": "hdwcp"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "88b3ff698c15a9b6",
@@ -61,15 +90,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "projects/reurb/202610.md",
+                "file": "projects/AifeBot 202611.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "202610"
+              "title": "AifeBot 202611"
+            }
+          },
+          {
+            "id": "bba9b9b3eafb9021",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/mayday.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mayday"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -315,32 +359,55 @@
                   "icon": "lucide-file",
                   "title": "202609"
                 }
+              },
+              {
+                "id": "6e612a3bd2afff82",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "NewGame.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "NewGame"
+                }
               }
-            ]
+            ],
+            "currentTab": 5
           }
         ],
         "direction": "vertical",
         "x": 56,
         "y": 30,
-        "width": 932,
-        "height": 1050,
+        "width": 1864,
+        "height": 994,
         "maximize": true,
         "zoom": 0
       }
     ]
   },
-  "active": "32243aa632c7fa0c",
+  "active": "bba9b9b3eafb9021",
   "lastOpenFiles": [
+    "projects/hdwcpx.md",
+    "projects/mayday.md",
+    "projects/hdwcp.md",
+    "NewGame.md",
+    "projects/NK_202611.md",
+    "projects/hdwcp/prps/00_Todos.md",
+    "projects/Idea.md",
+    "projects/AifeBot 202611.md",
     "projects/nextrek/prps/NK 202610.md",
     "projects/reurb/202610.md",
     "personal/misers/MISERS_202610.md",
-    "projects/hdwcp.md",
+    "projects/starfish.md",
+    "projects/rosetta.md",
     "projects/nextrek/prps/nextrek-developer-workflow.md",
     "projects/nextrek/prps/V3 UI Kits.md",
     "projects/nextrek/prps/建立 e2e.md",
     "projects/nextrek/prps/NK.md",
     "projects/nextrek/prps/202609.md",
-    "projects/hdwcp/prps/00_Todos.md",
     "projects/polunga/prps/202610.md",
     "projects/rosetta/prps/202610.md",
     "projects/rosetta/prps/202609.md",
@@ -349,14 +416,6 @@
     "personal/gaming/sre-simulator-game.md",
     "personal/misers",
     "projects/hdwcp/prps/202609.md",
-    "projects/reurb/REURB.md",
-    "未命名 1.md",
-    "未命名.md",
-    "projects/hdwcp/prps/00_UIKit.md",
-    "personal/xaifu/prps/Lora.md",
-    "personal/venux/prps/Venus.md",
-    "tech/tools/environment-setup.md",
-    "projects/hdwcp/2025-26.md",
-    "projects/nextrek/prps/Journal Draft Imports.md"
+    "projects/reurb/REURB.md"
   ]
 }
