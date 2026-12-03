@@ -9,6 +9,31 @@ TODO:
 - 增強 debug knowledge 能力
 	- 可能要參考最近的 程式 變動
 
+
+# 重塑 orchestrator
+
+- config.md 的專案設定太繁索，是否改用 yaml 設定
+- 收斂 project 的 repo 位置，不重複，同 project 的不同工作改用 worktree 工作，worktree 的位置依照慣例，與 project 指定路徑的加上 -worktree 當作目錄，在裡面開設工作用的 worktree 目錄
+	- 例如 ~/aktsk/ishin-tw/ishin-server 要進行名為 job1 的工作，就在 ~/aktsk/ishin-tw/ishin-server-worktree/job1/ 下建立該工作的 worktree 的空間，可參考目前設計的 shell command `wt`
+- 做 plan 的速度太慢，有沒有什麼方法簡化一問一答的流程
+
+重塑 version update 的工作：
+
+因為它是有持續性的，通常會一段時間每天都會做:
+- following merge
+- base branch 的 back merge (如果有的話)
+	- 後期有可能 base branch 不再更新 (ex: 已 merge 回 develop)，就可以停止 merge base branch (merge 了也沒有新東西)
+- 如果是 ishin-server 專案，還需要：
+	- merge into environment branch (需指定 environment branch，例如 gogeta)
+	- 部署測試環境，ex: gogeta，這個步驟目前還沒實作，預計做成一個呼叫 jenkins 部署的 skill
+
+我希望能有一個 agent 專門就是負責 version update
+它會負責多個版本的 merge task，且包括 ishin-server、ishin-cookbooks、ishin-analysis、ishin-bots
+
+
+
+
+
 ## 增加新的 skill: worklog-backfill
 
 有些情況我沒有透過 orchestrator 執行工作流程 (morning-routine + evening-retro)，是自行將當日的工作項目紀錄在 google sheet 中
