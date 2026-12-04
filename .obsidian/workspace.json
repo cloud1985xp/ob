@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "projects/nextrek/prps/NK 202610.md",
+                "file": "projects/hdwcpx.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NK 202610"
+              "title": "hdwcpx"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       },
       {
         "id": "88b3ff698c15a9b6",
@@ -388,21 +388,21 @@
       }
     ]
   },
-  "active": "bba9b9b3eafb9021",
+  "active": "035c9fd5bfbf6395",
   "lastOpenFiles": [
+    "projects/nextrek/prps/NK 202610.md",
+    "projects/mayday.md",
     "projects/polunga/prps/202611.md",
     "projects/polunga.md",
     "projects/ishin-muse.md",
     "projects/ishin-1repo.md",
     "projects/hdwcpx.md",
-    "projects/mayday.md",
     "projects/hdwcp.md",
     "NewGame.md",
     "projects/NK_202611.md",
     "projects/hdwcp/prps/00_Todos.md",
     "projects/Idea.md",
     "projects/AifeBot 202611.md",
-    "projects/nextrek/prps/NK 202610.md",
     "projects/reurb/202610.md",
     "personal/misers/MISERS_202610.md",
     "projects/starfish.md",
