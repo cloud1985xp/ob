@@ -18,7 +18,7 @@
 # UI 優化修改
 
 
-請依成品「https://claude.ai/artifact/BLv3xzCkJfzitPPX84gXx4?sk=ur2nPG4al7wRXu8jskqPFA」為基礎，建立並設計下面提出的 UI 元件或畫T
+請依成品「https://claude.ai/artifact/BLv3xzCkJfzitPPX84gXx4?sk=ur2nPG4al7wRXu8jskqPFA」為基礎，建立並設計下面提出的 UI 元件或畫面設計
 
 如果當前成品裡的 UI 設計(元件、版型、頁面等)不完整，
 你可以先將目前專案裡的設計補回成品之中
@@ -27,12 +27,8 @@
 在進到功能頁面裡，可以有「次導覽列選單」進入到下一層功能路徑，
 位置可以放在右上角，相當於 breadcrumb 列但靠右對位置
 
-請依成品「https://claude.ai/artifact/BLv3xzCkJfzitPPX84gXx4?sk=ur2nPG4al7wRXu8jskqPFA」為基礎，建立並設計次導覽列的 UI 元件
-
-如果當前成品裡的 UI 設計(元件、版型、頁面等)不完整，
-你可以先將目前專案裡的設計補回成品之中
-
-設計好元件後，實作成專案的  UI Component (並加在storybook 裡)
+請設計好「次導覽列」的 UI 元件
+並實作成專案的  UI Component (並加在storybook 裡)
 
 次級路徑舉例：
 例如「銷售 -> 訂單」功能下，可以再進入
@@ -63,3 +59,9 @@
 
 二、優化訂單瀏覽頁
 
+請參考舊版的瀏覽頁，優化新版的設計與版型，但不限於舊版的型式，
+請依現代化的設計以及頁面所含資訊，盡量發揮創意、目的加友介面友善和使用體驗
+
+已知問題
+- 訂單明細列表目前沒有樣式，請加以設計，並依「商品屬性」等資訊做適合的優化
+	- 明細資料的設計上可以盡量與「建立商品明細」結果呈現有設計上的一致性或連結
