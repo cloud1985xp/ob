@@ -18,7 +18,8 @@
 # UI 優化修改
 
 
-請依成品「https://claude.ai/artifact/BLv3xzCkJfzitPPX84gXx4?sk=ur2nPG4al7wRXu8jskqPFA」為基礎，建立並設計下面提出的 UI 元件或畫面設計
+請用 Claude Design (現在整合進 Artifact?)
+依成品「https://claude.ai/artifact/BLv3xzCkJfzitPPX84gXx4?sk=ur2nPG4al7wRXu8jskqPFA」為基礎，建立並設計下面提出的 UI 元件或畫面設計
 
 如果當前成品裡的 UI 設計(元件、版型、頁面等)不完整，
 你可以先將目前專案裡的設計補回成品之中
@@ -65,3 +66,7 @@
 已知問題
 - 訂單明細列表目前沒有樣式，請加以設計，並依「商品屬性」等資訊做適合的優化
 	- 明細資料的設計上可以盡量與「建立商品明細」結果呈現有設計上的一致性或連結
+- 資訊的重要程度(參考舊版畫面)
+	- 經銷商等資訊重要，使用者會需要看到當下的經銷商資料、聯絡資訊等
+	- 訂單的編號、狀態、金額也較重要
+	- 維修、修改、保固等資訊相對較少用到
