@@ -70,3 +70,15 @@
 	- 經銷商等資訊重要，使用者會需要看到當下的經銷商資料、聯絡資訊等
 	- 訂單的編號、狀態、金額也較重要
 	- 維修、修改、保固等資訊相對較少用到
+
+三、產品管理
+
+產品管理下 (/products) 的頁面請優化，包括：
+
+- 產品分類管理(/products/categories)，請套用列表的樣式
+- 各種會 belongs to category 的資料，請套用左右欄(分類篩選在側邊)的版型，包括
+	- 產品型號 (/products/models)
+	- 產品系統 (/products/systems)
+	- 操控系統(/products/operations)
+	- 
+
