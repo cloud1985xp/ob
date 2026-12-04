@@ -379,11 +379,11 @@
           }
         ],
         "direction": "vertical",
-        "x": 56,
+        "x": 696,
         "y": 30,
         "width": 1864,
-        "height": 994,
-        "maximize": true,
+        "height": 1050,
+        "maximize": false,
         "zoom": 0
       }
     ]
