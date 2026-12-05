@@ -87,10 +87,16 @@
 請先進行上述三項的優化
 完成後我再提出後續的介面修改項目
 
-四、列表頁調整
+## 四、價目表頁面調整
 
-以下幾個功能的列表頁的樣式也沒有被套用到，請套用跟 /products/categories 一樣的樣式
+價目表管理(/pricings) 下幾個功能的列表頁的樣式也沒有被套用到，請套用跟 /products/categories 一樣的樣式
 
+包括
 - pricings/modify-item-prices
 - pricings/transitions
 
+另外請用 claude design 重新設計價目表瀏覽頁面
+目前已知問題：
+
+- 價格表(價格矩陣)沒有樣式設計
+- 「操作系統升級」、「產品系統升級」、「其他升級選項」等WNU
