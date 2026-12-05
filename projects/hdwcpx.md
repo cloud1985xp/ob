@@ -95,9 +95,13 @@
 - pricings/modify-item-prices
 - pricings/transitions
 
-新增按鈕改名為「新增價
+調整名稱 ：
+- 「產品價目表管理」(/pricings/tables) 的新增按鈕改名為「新增價目表」
+- 「修改品價目管理」(/pricings/modify-item-prices) 的
+	- 頁面標題改為「修改品價目管理」
+	- 新增按鈕改名為「新增修改項目價格」
 
-另外請用 claude design 重新設計價目表瀏覽頁面
+另外請用 claude design 重新設計價目表瀏覽頁面 (/pricings/tables/:id)
 請一樣優化新版的設計與版型，但不限於舊版的型式，
 
 目前已知可改善的問題：
