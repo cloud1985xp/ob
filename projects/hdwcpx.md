@@ -87,5 +87,10 @@
 請先進行上述三項的優化
 完成後我再提出後續的介面修改項目
 
+四、列表頁調整
 
+以下幾個功能的列表頁的樣式也沒有被套用到，請套用跟 /products/categories 一樣的樣式
+
+- pricings/modify-item-prices
+- pricings/transitions
 
