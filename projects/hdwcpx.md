@@ -122,6 +122,16 @@
 - 確保套用到頁面設計樣式，包括有 breadcrumb、header…等，若有需要更新補充設計
 
 
+## 六、價目表管理的新增與編輯頁面
+
+也更新價目表管理下功能的新增與編輯頁面
+- 價目表管理 /pricings/tables
+- 修改品價目管理 /pricings/modify-item-prices
+- 工務人員
+
+一樣包括
+- 確保改成獨立的頁面 (而非跳出 modal)，抽出該資源的 form 元件(給 new/edit 共用)
+- 確保套用到頁面設計樣式，包括有 breadcrumb、header…等，若有需要更新補充設計
 
 
 # Todo
