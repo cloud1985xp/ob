@@ -310,7 +310,11 @@
 - 輸出產生
 	- 訂購單
 	- 出貨單：舊版是直式，新版變直式
-
+- 特定 code 的 roles 要被鎖定，例如
+	- administrator
+	- dealer
+	- factory
+	- cooperator
 
 
 ## 檢查金額顯示的條件
