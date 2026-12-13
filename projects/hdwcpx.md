@@ -323,9 +323,10 @@
 - 出貨作業
 	- [x] 預設要是「未來出貨」條件
 	- [ ] 列表要加上「說明」欄位
-- 輸出產生
+- 確認輸出產生
 	- 訂購單
-	- 出貨單：舊版是直式，新版變直式
+	- 出貨單 (wkhtmltopdf 版本問題)
+- 舊版的「折價券」可折數量設定功能 (http://hdwcp.test/marketings/deductibles)
 - 特定 code 的 roles 要被鎖定，例如
 	- administrator
 	- dealer
