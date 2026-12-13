@@ -379,8 +379,8 @@
           }
         ],
         "direction": "vertical",
-        "x": 1972,
-        "y": -780,
+        "x": 1976,
+        "y": 300,
         "width": 932,
         "height": 693,
         "maximize": true,
@@ -392,10 +392,10 @@
   "lastOpenFiles": [
     "NewGame.md",
     "projects/hdwcpx.md",
+    "projects/mayday.md",
     "projects/NK_202611.md",
     "projects/Idea.md",
     "projects/nextrek/prps/NK 202610.md",
-    "projects/mayday.md",
     "projects/polunga/prps/202611.md",
     "projects/polunga.md",
     "projects/ishin-muse.md",
