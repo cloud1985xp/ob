@@ -306,12 +306,12 @@
 
 ## 問題修正
 
-請修正以下問題
+請從 main branch 為 base 開新分支，修正以下問題：
 
 - 出貨作業的列表畫面，加上顯示每筆出貨作業的「說明(text)」欄位，最多80字，超出的部分截斷
 - 舊版的「折價券管理」有可以設定初始「可折數量設定」的功能，是不是沒有 migrate 到新版？沒有的話請處理 migrate，並改放在後台 settings 裡
 	- 選項放在選單「行銷」下
-	- 路徑：
+	- 路徑：/settings/coupon-deductibles
 # Todo
 - [x] 側欄(類別)篩選要有 fixed top 效果
 - 優化 dashboard
