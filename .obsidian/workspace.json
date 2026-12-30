@@ -85,7 +85,10 @@
               "state": {
                 "file": "projects/Misers Notes.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Misers Notes"
@@ -106,7 +109,10 @@
               "state": {
                 "file": "personal/misers/MISERS_202610.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "MISERS_202610"
@@ -395,7 +401,10 @@
                   "state": {
                     "file": "NewGame.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "NewGame"
@@ -406,11 +415,11 @@
           }
         ],
         "direction": "vertical",
-        "x": 1976,
-        "y": 300,
-        "width": 932,
-        "height": 693,
-        "maximize": true,
+        "x": 0,
+        "y": 1048,
+        "width": 1,
+        "height": 32,
+        "maximize": false,
         "zoom": 0
       }
     ]
