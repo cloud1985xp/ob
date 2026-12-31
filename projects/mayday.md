@@ -23,7 +23,7 @@ Mayday 我簡單將它定位為一鍵讓 Agent 代理執行 skill 的平台
 - 系統端管理人員會在平台上架許多不同功能的 Agent Skill 工具包
 - 開放讓用戶使用 skill
 
-每次執行，使用者要依該 skill 所需的資料、輸入參數或上傳檔案
+每次執行，使用者要依該 skill 所需的資料，輸入參數或上傳檔案，按下執行
 然後啟動 AI Agent 執行該 Skill，執行後將結果產出回傳給用戶
 
 第一核心是 AI Agent 運作的機制
@@ -76,7 +76,13 @@ Agent 依收到的 prompt 去執行 skill 然後完成工作，回傳結果給 u
 
 然後未來再開放讓各使用者也可以上架自己做的 skill
 
-技術
+## 技術
+- LiveView 實作用戶互動網頁
 - Oban 做非同步工作處理
 - ACP (預計使用 arbor_acp 這個 package，請研究如何使用)
 - Flame 做負載分散 (預計上線會使用 GKE + Autopilot)
+
+前端框架一樣使用 Tailwindcss + daisyui + esbuild + lucide icon system 為基礎
+
+
+若有其他需要確認的問題或意見請提出
