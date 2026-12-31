@@ -71,7 +71,10 @@
               "state": {
                 "file": "NewGame.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "NewGame"
@@ -95,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "88b3ff698c15a9b6",
@@ -428,8 +431,9 @@
       }
     ]
   },
-  "active": "bba9b9b3eafb9021",
+  "active": "d2b29f899a845931",
   "lastOpenFiles": [
+    "projects/mayday.md",
     "projects/Misers Notes.md",
     "personal/misers/MISERS_202610.md",
     "projects/hdwcpx.md",
@@ -437,7 +441,6 @@
     "projects/hdwcp.md",
     "projects/NK_202611.md",
     "未命名 2.md",
-    "projects/mayday.md",
     "projects/Idea.md",
     "projects/nextrek/prps/NK 202610.md",
     "projects/polunga/prps/202611.md",
