@@ -32,12 +32,21 @@ Mayday 我定位為讓 Agent 代理執行 skill 的平台
 - 建立獨自隔離的工作區
 - 載入 skill (可能包括這次要執行的 skill 以及一些系統預設要有的 skill)
 - 這個 Agent 啟動運行的環境配置是透過程式持續更新、維護、強化的
-Agent 依收到的 prompt 去
+Agent 依收到的 prompt 去執行 skill 然後完成工作，回傳結果給 user
 
-再來是格式化的輸入
-用戶不直接下 prompt 來跟啟動 Agent
-而是每個 skill 會先定義好 prompt template 和所需要輸入資料
-執行時將使用者輸入的參數用放進 template 做為 prompt
+開發測試時，會使用系統端定義的 LLM Provider 與 API Token / Subscription Token
+實際上線時，可能會同時允許：使用系統端 或 使用者自行提供的 Provider + Token
+這部分保留彈性，視商業模式而定，例如：
+- 有的 skill 開放直接使用，或
+- 需要訂閱資格取得配額使用
+- 或直接讓使用者自行設定 Token 使用
+
+第二部分是格式化的輸入與輸出
+要簡化操作和減少錯誤，用戶不需要自己下 prompt 來啟動 Agent
+而是每個 skill 上架時，需要先定義好 prompt template 和所需要輸入的參數
+執行時將使用者輸入的參數用放進 template 做為 prompt 再呼叫 Agent
+換言之，使用者其實不知道背後到底是不是 AI Agent 在做事
+對用戶而言一樣只是填寫表單，背後NR
 
 使用者端執行的介面，會是依 template 設計好的表單
 使用者只要從表單填寫(或上傳檔案)
