@@ -15,26 +15,33 @@
 
 Mayday 我定位為讓 Agent 代理執行 skill 的平台
 
-係上架一個 skill 工具
+系統端管理人員會在平台上架許多不同功能的 Agent Skill 工具包
 
 開放讓用戶使用 skill
-每次執行，會依該 skill 的需要，輸入所需的參數、資料
-啟動 AI Agent 執行該 Skill
-將結果產出回傳給 用戶
+每次執行，使用者要依該 skill 的需要，輸入所需的參數、資料
+然後啟動 AI Agent 執行該 Skill，執行後將結果產出回傳給用戶
 
-第一是 AI Agent
+第一核心是 AI Agent 運作的機制
 透過 ACP 啟動 agent 並與使用者端的程式交互
 
 再來是格式化的輸入
-用戶不直接下 prompt 來跟啟動 agent
-而是每個 skill 會設定好 prompt template
-只有需要使用者輸入的部分用 placeholder 取代
+用戶不直接下 prompt 來跟啟動 Agent
+而是每個 skill 會先定義好 prompt template 和所需要輸入資料
+執行時將使用者輸入的參數用放進 template 做為 prompt
 
-而使用者端啟動的介面，仍會是依 template 設計好的表單
+使用者端執行的介面，會是依 template 設計好的表單
 使用者只要從表單填寫(或上傳檔案)
 程式再將對應的輸入放進 template 產生 prompt 來呼叫 agent 執行 skill
 
-輸出端也
+透過在 prompt 裡要求 Agent 輸出的格式
+輸出端就是將 Agent 的產出視為一種 Artifact，可能是 markdown 文件、html 文件、pdf、或其他產出的附件檔等
 
 第一階段可以先實作 agent 層
-輸入輸出
+輸入輸出先維持單純的 prompt 輸入，並直接輸出 agent 的回應內容
+
+第二階段再來定義格式化的輸入、輸出
+包括輸入端依 skill 設計表單，輸出端定義各種格式的輸出
+
+第三階段
+
+
