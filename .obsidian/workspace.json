@@ -140,13 +140,17 @@
               "state": {
                 "file": "projects/mayday.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "mayday"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -424,10 +428,10 @@
       }
     ]
   },
-  "active": "fc4998dddd3cee4c",
+  "active": "bba9b9b3eafb9021",
   "lastOpenFiles": [
-    "personal/misers/MISERS_202610.md",
     "projects/Misers Notes.md",
+    "personal/misers/MISERS_202610.md",
     "projects/hdwcpx.md",
     "NewGame.md",
     "projects/hdwcp.md",
